@@ -12,7 +12,7 @@ import '../models/hourlyWeather.dart';
 import '../models/weather.dart';
 
 class WeatherProvider with ChangeNotifier {
-  String apiKey = 'Enter Your API Key';
+  String apiKey = '1465abf5ff1427a566547c0ec4a43875';
   late Weather weather;
   late AdditionalWeatherData additionalWeatherData;
   LatLng? currentLocation;
