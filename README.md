@@ -54,3 +54,4 @@ A simple weather App created using [Flutter](https://flutter.dev/) and [Dart](ht
 
 ## License
 Distributed under the MIT License. See `LICENSE` for more information.
+# FlutterWeather
